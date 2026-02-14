@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Museum Collections</title>
+
+<link rel="stylesheet" href="../css/collections.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="collections.html">Collections</a>
+    <a href="museum.html">Museum</a>
+    <a href="shop.html">Shop</a>
+</nav>
+
+<h1>Museum Collections Gallery</h1>
+
+<p class="modal-instruction">
+Click on any artifact image to view its full cultural interpretation.
+</p>
+
+<!-- ================= COLLECTION GRID ================= -->
+<main>
+
+<section class="collections-gallery">
+
+<!-- ITEM 1 -->
+<div class="collection-item">
+
+    <img src="../images/collections/starbone-totem.jpg"
+         alt="Starbone Totem carved fossil artifact"
+         class="open-modal"
+         data-modal-target="#modal-text-starbone">
+
+    <h3>Starbone Totem</h3>
+
+    <p>
+        Collection: Fossil Relics<br>
+        Material: Fossilized Bone Composite<br>
+        Location Found: Abyssal Ridge<br>
+        Function: Ceremonial Boundary Marker
+    </p>
+
+</div>
+
+
+<!-- ITEM 2 -->
+<div class="collection-item">
+
+    <img src="../images/collections/coral-incense.jpg"
+         alt="Coral Queen ritual incense vessel"
+         class="open-modal"
+         data-modal-target="#modal-text-coral">
+
+    <h3>Coral Queen Incense</h3>
+
+    <p>
+        Collection: Deep Ur Rituals<br>
+        Material: Coral Resin Blend<br>
+        Location Found: Sunken Temple<br>
+        Function: Sacred Offerings
+    </p>
+
+</div>
+
+
+<!-- ITEM 3 -->
+<div class="collection-item">
+
+    <img src="../images/collections/tidecompass.jpg"
+         alt="Ancient Tide Compass navigation instrument"
+         class="open-modal"
+         data-modal-target="#modal-text-tidecompass">
+
+    <h3>Ancient Tide Compass</h3>
+
+    <p>
+        Collection: Navigator Tools<br>
+        Material: Brass & Glass<br>
+        Location Found: Mariner’s Trench<br>
+        Function: Ocean Navigation
+    </p>
+
+</div>
+
+
+<!-- ITEM 4 -->
+<div class="collection-item">
+
+    <img src="../images/collections/abyss-mask.jpg"
+         alt="Abyss Ritual Mask ceremonial artifact"
+         class="open-modal"
+         data-modal-target="#modal-text-abyssmask">
+
+    <h3>Abyss Ritual Mask</h3>
+
+    <p>
+        Collection: Ceremonial Artifacts<br>
+        Material: Lacquered Wood<br>
+        Location Found: Drowned Sanctum<br>
+        Function: Ritual Ceremony
+    </p>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- ================= MODAL TEXT BLOCKS ================= -->
+
+<!-- ITEM 1 MODAL -->
+<div class="modal-item" id="modal-text-starbone" hidden>
+
+<h2 id="modal-title">Starbone Totem</h2>
+
+<p><strong>Material:</strong> Fossilized bone composite with resin stabilization</p>
+<p><strong>Function:</strong> Ceremonial boundary and celestial marker</p>
+<p><strong>Location Found:</strong> Abyssal Ridge escarpment</p>
+
+<br>
+
+<p>
+The Starbone Totem is believed to have functioned as a ceremonial
+boundary post marking sacred astronomical observation grounds.
+Carved from dense fossilized remains and later reinforced with
+mineral resin, the structure exhibits both ritual reverence and
+technical preservation practices.
+</p>
+
+<p>
+Excavation notes describe the totem as positioned along a wind-cut
+ridge aligned with seasonal star risings. Micro-etchings along the
+upper arc resemble constellational mapping, though no definitive
+celestial chart has yet been confirmed.
+</p>
+
+<p>
+Char deposits and mineral pigment traces found at its base suggest
+offering rites or night-fire ceremonies. Its elevated placement,
+combined with symbolic carvings, indicates the object functioned
+as a liminal marker between terrestrial and cosmological space.
+</p>
+
+</div>
+
+
+<!-- ITEM 2 MODAL -->
+<div class="modal-item" id="modal-text-coral" hidden>
+
+<h2 id="modal-title">Coral Queen Incense</h2>
+
+<p><strong>Material:</strong> Coral resin and mineral ash blend</p>
+<p><strong>Function:</strong> Sacred aromatic offering</p>
+<p><strong>Location Found:</strong> Submerged temple vault</p>
+
+<br>
+
+<p>
+Coral Queen Incense was used in submerged ceremonial rites
+honoring oceanic deities associated with fertility, tides,
+and renewal. The hardened resin blend emits a saline floral
+aroma when burned, suggesting ritual sensory immersion.
+</p>
+
+<p>
+Fragments of censer bowls recovered nearby indicate the
+incense was burned during choral invocations timed to lunar
+tide cycles. Residue analysis reveals crushed shell, pearl
+dust, and preserved kelp oils.
+</p>
+
+<p>
+Local maritime folklore claims the smoke allowed priests
+to “breathe with the sea,” symbolically dissolving the
+boundary between human and abyssal realms.
+</p>
+
+</div>
+
+
+<!-- ITEM 3 MODAL -->
+<div class="modal-item" id="modal-text-tidecompass" hidden>
+
+<h2 id="modal-title">Ancient Tide Compass</h2>
+
+<p><strong>Material:</strong> Brass housing with glass dial</p>
+<p><strong>Function:</strong> Tidal navigation instrument</p>
+<p><strong>Location Found:</strong> Mariner’s Trench wreckage</p>
+
+<br>
+
+<p>
+The Ancient Tide Compass is a hybrid navigational device
+combining magnetic orientation with tidal flow tracking.
+Unlike traditional compasses, its inner dial rotates on a
+liquid mercury channel calibrated to gravitational pull.
+</p>
+
+<p>
+Etched symbols correspond to seasonal currents rather than
+cardinal directions, suggesting navigators prioritized
+ocean movement over land reference.
+</p>
+
+<p>
+Scholars believe the instrument enabled safe passage through
+otherwise impassable trench corridors, mapping invisible
+currents as maritime highways.
+</p>
+
+</div>
+
+
+<!-- ITEM 4 MODAL -->
+<div class="modal-item" id="modal-text-abyssmask" hidden>
+
+<h2 id="modal-title">Abyss Ritual Mask</h2>
+
+<p><strong>Material:</strong> Lacquered wood with shell inlay</p>
+<p><strong>Function:</strong> Ceremonial transformation mask</p>
+<p><strong>Location Found:</strong> Drowned Sanctum chamber</p>
+
+<br>
+
+<p>
+The Abyss Ritual Mask was worn by priestly officiants during
+deepwater initiation ceremonies. Its elongated features and
+shell-lined interior amplified underwater acoustics.
+</p>
+
+<p>
+Pigment traces indicate the mask was repainted between rites,
+suggesting evolving spiritual identities rather than fixed
+iconography.
+</p>
+
+<p>
+Oral traditions describe wearers as “voices of the trench,”
+believed to channel ancestral ocean spirits through masked
+performance.
+</p>
+
+</div>
+
+
+
+<!-- ================= MODAL SHELL ================= -->
+<div class="modal" id="modal" style="display:none" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-content">
+    <button class="close-modal">X</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+
+
+<!-- ================= MODAL SCRIPT ================= -->
+<script>
+(function(){
+  const modal      = document.getElementById('modal');
+  const modalBody  = document.getElementById('modal-body');
+  const closeBtn   = modal.querySelector('.close-modal');
+  let lastTrigger  = null;
+
+  function openFrom(selector, trigger){
+    const src = document.querySelector(selector);
+    if (!src) return;
+    modalBody.innerHTML = src.innerHTML;
+    modal.style.display = 'block';
+    lastTrigger = trigger || null;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal(){
+    modal.style.display = 'none';
+    modalBody.innerHTML = '';
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('click', (e)=>{
+    const trigger = e.target.closest('[data-modal-target]');
+    if (trigger){
+      e.preventDefault();
+      openFrom(trigger.getAttribute('data-modal-target'), trigger);
+      return;
+    }
+    if (e.target === modal || e.target.closest('.close-modal')) closeModal();
+  });
+
+})();
+</script>
+
+
+</body>
+</html>
